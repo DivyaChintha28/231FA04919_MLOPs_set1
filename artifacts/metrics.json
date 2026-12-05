@@ -1,0 +1,51 @@
+{
+  "target_mapping": {
+    "0": "pass",
+    "1": "fail"
+  },
+  "test_size": 0.2,
+  "random_state": 42,
+  "selected_model": "LogisticRegression",
+  "results": [
+    {
+      "model": "LogisticRegression",
+      "accuracy": 0.76,
+      "precision_fail": 0.9726027397260274,
+      "recall_fail": 0.7634408602150538,
+      "f1_fail": 0.8554216867469879,
+      "macro_precision": 0.5788939624556063,
+      "macro_recall": 0.738863287250384,
+      "macro_f1": 0.5747696669029058,
+      "confusion_matrix": [
+        [
+          5,
+          2
+        ],
+        [
+          22,
+          71
+        ]
+      ]
+    },
+    {
+      "model": "RandomForest",
+      "accuracy": 0.93,
+      "precision_fail": 0.93,
+      "recall_fail": 1.0,
+      "f1_fail": 0.9637305699481865,
+      "macro_precision": 0.465,
+      "macro_recall": 0.5,
+      "macro_f1": 0.48186528497409326,
+      "confusion_matrix": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          93
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Dataset shape: 500 rows x 6 columns
+Missing values: 0
+Duplicate rows: 0
+Pass: 35 (7%); Fail: 465 (93%)
+Selected model by macro F1: LogisticRegression
+See metrics.json for per-model metrics and confusion matrices.
